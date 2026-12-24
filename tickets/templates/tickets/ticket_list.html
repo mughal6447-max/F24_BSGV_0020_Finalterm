@@ -1,0 +1,33 @@
+{% extends "base.html" %}
+{% block title %}Tickets - CampusFix{% endblock %}
+{% block content %}
+<h1 class="h3 mb-3">All Tickets</h1>
+{% if tickets %}
+  <div class="table-responsive">
+    <table class="table table-striped bg-white shadow-sm">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Priority</th>
+          <th>Category</th>
+          <th>Reporter</th>
+          <th>Created</th>
+        </tr>
+      </thead>
+      <tbody>
+        {% for ticket in tickets %}
+          <tr>
+            <td><a href="{% url 'ticket_detail' ticket.pk %}">{{ ticket.title }}</a></td>
+            <td>{{ ticket.priority }}</td>
+            <td>{{ ticket.category.name }}</td>
+            <td>{{ ticket.reporter.username }}</td>
+            <td>{{ ticket.created_at|date:"d M Y" }}</td>
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% else %}
+  <p class="text-muted">No tickets yet.</p>
+{% endif %}
+{% endblock %}

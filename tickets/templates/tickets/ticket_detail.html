@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ ticket.title }} - CampusFix{% endblock %}
+{% block content %}
+<div class="card shadow-sm">
+  <div class="card-body">
+    <h1 class="h3 mb-3">{{ ticket.title }}</h1>
+    <p><strong>Description:</strong> {{ ticket.description }}</p>
+    <p><strong>Priority:</strong> {{ ticket.priority }}</p>
+    <p><strong>Category:</strong> {{ ticket.category.name }}</p>
+    <p><strong>Reporter:</strong> {{ ticket.reporter.username }}</p>
+    <p><strong>Created:</strong> {{ ticket.created_at|date:"d M Y H:i" }}</p>
+    <div class="d-flex gap-2 mt-3">
+      <a class="btn btn-secondary" href="{% url 'ticket_list' %}">Back to list</a>
+      {% if user == ticket.reporter %}
+        <a class="btn btn-warning" href="{% url 'ticket_edit' ticket.pk %}">Edit</a>
+      {% endif %}
+    </div>
+  </div>
+</div>
+{% endblock %}
