@@ -1,0 +1,93 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$VU4lQK2gMcJhBBX6TFBZja$faCL54XIblISpAoyUNhVQWs042PS48ukiRA3iHPdPBY=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "kings",
+    "first_name": "",
+    "last_name": "",
+    "email": "kingshoaib7865@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-24T04:19:19.425Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$ieUtOvtkSu8yMWs8fuppaV$2nhKwmuC9OlkZT05MAs4pWRKclPpbjlKadIK7ubDO+o=",
+    "last_login": "2026-12-24T05:04:53.645Z",
+    "is_superuser": true,
+    "username": "mughal6447",
+    "first_name": "",
+    "last_name": "",
+    "email": "kingshoib7865@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-24T05:04:15.302Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "m8wktscytnpckevwhoaa1c9r8aevtu62",
+  "fields": {
+    "session_data": ".eJxVjEEKwyAQAP-y5yJqI5vNsfe-QdRda9qiEJNT6N9LIIf2OjPMDj5sa_Fbl8XPDBNYuPyyGNJL6iH4GeqjqdTqusxRHYk6bVf3xvK-ne3foIReYAJCFmK2Yg0PwQpm7diJziiYyAhe7RA1mlFTNiSI5FKgJOLQ6pEIPl_yJTfL:1xgb0X:x6wJstcz75xvmhDLx_9t_dFa8zcqx-ADqR2LL4ImSRc",
+    "expire_date": "2027-01-07T05:04:53.654Z"
+  }
+},
+{
+  "model": "tickets.category",
+  "pk": 1,
+  "fields": {
+    "name": "Network"
+  }
+},
+{
+  "model": "tickets.category",
+  "pk": 2,
+  "fields": {
+    "name": "Hardware"
+  }
+},
+{
+  "model": "tickets.category",
+  "pk": 3,
+  "fields": {
+    "name": "Software"
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 1,
+  "fields": {
+    "title": "Projector",
+    "description": "Tube Blast",
+    "priority": "Medium",
+    "created_at": "2026-12-24T05:29:41.321Z",
+    "category": 2,
+    "reporter": [
+      "mughal6447"
+    ]
+  }
+},
+{
+  "model": "tickets.ticket",
+  "pk": 2,
+  "fields": {
+    "title": "Projector",
+    "description": "Tube Blast",
+    "priority": "Medium",
+    "created_at": "2026-12-24T05:31:19.543Z",
+    "category": 2,
+    "reporter": [
+      "mughal6447"
+    ]
+  }
+}
+]
