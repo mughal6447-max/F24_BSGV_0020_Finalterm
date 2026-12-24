@@ -1,0 +1,48 @@
+﻿========================================================================
+CampusFix — Django Finalterm Lab Assessment (CS3633 - Web Programming)
+Student ID : F24_BSGV_0020
+Repository : https://github.com/mughal6447-max/F24_BSGV_0020_Finalterm
+Document   : AI Prompt Log (Gemini)
+========================================================================
+
+1. Project Requirements & Full Implementation Plan
+   "Solve the attached CS3633 Finalterm Lab Paper (CampusFix Django
+   project) and transcribe/solve the whiteboard picture work."
+
+2. Git Configuration (.gitignore)
+   "How do I create the .gitignore file in the project root directory?"
+
+3. Git Staging & Commit Warning Check
+   "I ran 'git add .' and received a line-ending warning (LF will be
+   replaced by CRLF) before running 'git commit' for Task 01. Is this
+   okay and what should I do next?"
+
+4. Post-Setup & Detailed Next Steps
+   "I have completed the setup and files up to the Task 03 templates and
+   commits. Provide detailed next steps for verification, testing, and
+   submission."
+
+5. Step-by-Step Recovery Walkthrough
+   "Right now only requirements.txt is created in my project folder.
+   Explain clearly step-by-step what remaining files and commands I need
+   to run."
+
+6. GitHub Repository Push
+   "Then we push the code to GitHub—how should I configure and push the
+   local repository?"
+
+7. GitHub Repository Link File
+   "Now I need to create a text file containing the GitHub repository
+   link."
+
+8. GitHub Link Customization
+   "My GitHub username is 'mughal6447-max' and the repository name is
+   'F24_BSGV_0020_Finalterm'."
+
+9. AI Prompt Log File Creation
+   "Create a text file documenting the Gemini prompts used for this
+   project."
+
+10. PowerShell Command for Prompt Log
+    "Provide a PowerShell command to generate the gemini_prompt.txt file
+    directly inside the project root."

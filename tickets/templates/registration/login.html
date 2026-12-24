@@ -1,18 +1,31 @@
+@"
 {% extends "base.html" %}
-{% block title %}Log in - CampusFix{% endblock %}
+{% block title %}Login | CampusFix{% endblock %}
 {% block content %}
-<div class="row justify-content-center">
-  <div class="col-md-4">
-    <div class="card shadow-sm">
-      <div class="card-body">
-        <h1 class="h4 mb-3">Log in</h1>
-        <form method="post">
-          {% csrf_token %}
-          {{ form.as_p }}
-          <button type="submit" class="btn btn-primary w-100">Log in</button>
-        </form>
+<div class="row justify-content-center mt-5">
+  <div class="col-md-5 col-lg-4">
+    <div class="card p-4">
+      <div class="text-center mb-3">
+        <h3 class="fw-bold mb-1">CampusFix</h3>
+        <p class="text-muted small mb-0">Sign in to manage IT helpdesk tickets</p>
       </div>
+      {% if form.errors %}
+        <div class="alert alert-danger py-2 small">Invalid username or password. Please try again.</div>
+      {% endif %}
+      <form method="post">
+        {% csrf_token %}
+        <div class="mb-3">
+          <label class="form-label fw-semibold small">Username</label>
+          <input type="text" name="username" class="form-control" autofocus required>
+        </div>
+        <div class="mb-3">
+          <label class="form-label fw-semibold small">Password</label>
+          <input type="password" name="password" class="form-control" required>
+        </div>
+        <button type="submit" class="btn btn-dark w-100 fw-semibold">Sign In</button>
+      </form>
     </div>
   </div>
 </div>
 {% endblock %}
+"@ | Out-File -FilePath templates\registration\login.html -Encoding utf8

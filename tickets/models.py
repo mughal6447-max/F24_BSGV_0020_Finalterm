@@ -42,4 +42,4 @@ class Ticket(models.Model):
         return self.title
 
     def get_absolute_url(self):
-        return reverse("ticket_detail", kwargs={"pk": self.pk})
+        return reverse("tickets:detail", kwargs={"pk": self.pk})
